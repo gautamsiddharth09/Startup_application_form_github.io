@@ -61,3 +61,11 @@ table{
 table>tbody>tr{
   border: none;
 }
+ input::placeholder{
+  color: #e9b216 !important;
+  
+
+ }
+ .input_bg{
+  background-color: black !important;
+ }
